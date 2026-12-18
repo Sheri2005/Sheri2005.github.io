@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portafolio de Matías Sánchez</title>
+<meta name="claude:search" content="Portafolio académico personal de un estudiante de la UEES con dos proyectos: el frontend en Angular y el backend en NestJS con PostgreSQL del módulo de Gestión del sistema SPARE. Diseño morado con acentos lila, cada proyecto con una maqueta (la app o una terminal), su descripción, tecnologías, aporte personal y enlaces al código. Página tipo portafolio o currículum web de desarrollador.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f7f3ff,#120a24);--card:light-dark(#ffffff,#1c1236);--ink:light-dark(#1b0f33,#f3edff);--mute:light-dark(#62577a,#b7a9d6);--line:light-dark(#e4dbf7,#2f2252);--pur:#5b21b6;--deep:#2a0e5c;--lila:light-dark(#ede4ff,#2a1d4a);--lime:#e9d5ff}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{margin:0;font-family:"Plus Jakarta Sans",Inter,sans-serif;line-height:1.05}
+a{color:light-dark(#5b21b6,#c4a6ff)}
+.w{max-width:1060px;margin:0 auto;padding:0 20px}
+code{font-family:"JetBrains Mono",monospace;font-size:.86em;overflow-wrap:anywhere}
+html{scroll-padding-top:76px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.top{background:var(--deep);color:#fff;position:relative;overflow:hidden}
+.top::before{content:"";position:absolute;width:620px;height:620px;border-radius:50%;background:#7c3aed;right:-160px;top:-220px;opacity:.55}
+.top::after{content:"";position:absolute;width:300px;height:300px;border-radius:50%;background:var(--lime);right:24%;bottom:-200px;opacity:.35;background:#c084fc}
+header{position:relative;z-index:2}
+header .w{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:72px;flex-wrap:wrap}
+.logo{font-family:"Plus Jakarta Sans",sans-serif;font-weight:800;font-size:22px;color:#fff;text-decoration:none}
+.logo span{color:var(--lime)}
+nav{display:flex;gap:4px;flex-wrap:wrap}
+nav a{color:#e3d6ff;text-decoration:none;padding:10px 14px;border-radius:30px;font-size:15px}
+nav a:hover,nav a:focus-visible{background:rgba(255,255,255,.12);color:#fff}
+.hero{position:relative;z-index:1;padding:36px 0 64px}
+.hero .w{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:40px;align-items:center}
+@media(max-width:900px){.hero .w{grid-template-columns:minmax(0,1fr)}}
+.hi{display:inline-block;background:var(--lime);color:var(--deep);font-weight:600;font-size:14px;border-radius:30px;padding:6px 14px}
+.hero h1{font-size:clamp(40px,6vw,68px);font-weight:800;letter-spacing:-.03em;margin:18px 0 14px}
+.hero p{font-size:17px;color:#e3d6ff;max-width:34em;margin:0}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:30px;font-weight:600;text-decoration:none;font-size:15.5px}
+.btn.l{background:var(--lime);color:var(--deep)}
+.btn.g{border:1.5px solid rgba(255,255,255,.45);color:#fff}
+.btn:focus-visible{outline:3px solid var(--lime);outline-offset:3px}
+.idcard{background:rgba(255,255,255,.1);backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.22);border-radius:20px;padding:20px;position:relative;max-width:340px;justify-self:end;width:100%}
+@media(max-width:900px){.idcard{justify-self:start}}
+.idcard dl{margin:0;display:grid;gap:10px}
+.idcard dt{font-size:13px;color:#cdb9ff}
+.idcard dd{margin:0;font-weight:600}
+.idcard dd a{color:var(--lime)}
+.av{display:grid;place-items:center;width:52px;height:52px;border-radius:16px;font-size:20px!important;background:var(--lime);color:var(--deep);font:800 24px "Plus Jakarta Sans",sans-serif;margin-bottom:18px}
+</style>
+<div class="top" id="inicio">
+<header><div class="w">
+  <a class="logo" href="#inicio">matías<span>.</span>dev</a>
+  <nav><a href="#sobre-mi">Sobre mí</a><a href="#proyectos">Proyectos</a><a href="https://github.com/Sheri2005">GitHub</a></nav>
+</div></header>
+<section class="hero"><div class="w">
+  <div>
+    <span class="hi">Portafolio académico · UEES 2026</span>
+    <h1>Matías Sánchez</h1>
+    <p>Hago las dos mitades de una app web: la interfaz que usa la gente y la API que la alimenta. Aquí están mis proyectos del módulo de Gestión de SPARE, el sistema de planificación académica y reserva de espacios de la universidad.</p>
+    <div class="cta"><a class="btn l" href="#proyectos">Ver proyectos</a><a class="btn g" href="https://github.com/Sheri2005">GitHub</a></div>
+  </div>
+  <aside class="idcard" id="sobre-mi">
+    <div class="av">MS</div>
+    <dl>
+      <div><dt>Institución</dt><dd>Universidad Espíritu Santo (UEES)</dd></div>
+      <div><dt>Materia</dt><dd>Desarrollo de Aplicaciones Web</dd></div>
+      <div><dt>Docente</dt><dd>Ing. Vanessa Jurado</dd></div>
+      <div><dt>GitHub</dt><dd><a href="https://github.com/Sheri2005">@Sheri2005</a></dd></div>
+    </dl>
+  </aside>
+</div></section>
+</div>
+
+<style>
+.strip{background:var(--pur);color:#fff}
+.strip .w{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;padding-block:20px}
+.strip b{display:block;font:800 32px/1 "Plus Jakarta Sans",sans-serif;color:var(--lime)}
+.strip span{font-size:14px;color:#e3d6ff}
+</style>
+<div class="strip"><div class="w">
+  <div><b>2</b><span>proyectos</span></div>
+  <div><b>10</b><span>componentes míos en el front</span></div>
+  <div><b>52</b><span>commits míos en main</span></div>
+  <div><b>298</b><span>pruebas del backend pasando</span></div>
+</div></div>
+
+<style>
+.projs{padding:56px 0 64px}
+.head{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:34px}
+.head h2{font-size:clamp(32px,4.5vw,48px);font-weight:800;letter-spacing:-.02em}
+.head p{color:var(--mute);margin:12px 0 0;max-width:36em}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;background:var(--lila);padding:6px;border-radius:40px}
+.tabs button{font:inherit;font-size:15px;min-height:44px;padding:0 20px;border-radius:30px;border:0;background:transparent;color:var(--ink);cursor:pointer}
+.tabs button[aria-pressed=true]{background:var(--pur);color:#fff;font-weight:600}
+.tabs button:focus-visible{outline:3px solid var(--pur);outline-offset:2px}
+.proj{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);background:var(--card);border:1px solid var(--line);border-radius:22px;overflow:hidden;margin-bottom:24px;align-items:start}
+.proj[hidden]{display:none}
+@media(max-width:960px){.proj{grid-template-columns:minmax(0,1fr)}}
+.vis{background:var(--pur);padding:24px;display:flex;flex-direction:column;gap:18px;align-self:stretch;color:#fff;position:relative;overflow:hidden}
+.vis::after{content:"";position:absolute;width:260px;height:260px;border-radius:50%;background:#7c3aed;left:-90px;bottom:-110px}
+.vis>*{position:relative;z-index:1}
+.num{font:800 44px/1 "Plus Jakarta Sans",sans-serif;color:var(--lime)}
+.figs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.figs div{background:rgba(255,255,255,.12);border-radius:12px;padding:10px 12px}
+.figs b{display:block;font:700 24px/1 "Plus Jakarta Sans",sans-serif}
+.figs span{font-size:13.5px;color:#e3d6ff}
+.win{background:#fff;color:#1b0f33;border-radius:14px;overflow:hidden;box-shadow:0 20px 40px rgba(20,0,60,.35)}
+.bar{display:flex;gap:6px;align-items:center;padding:9px 12px;background:#efe8ff}
+.bar i{width:10px;height:10px;border-radius:50%;background:#c9b6f5}
+.bar span{margin-left:8px;font-size:11.5px;color:#62577a;background:#fff;border-radius:6px;padding:2px 10px;flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.lv{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;padding:12px}
+.lv div{border:1px solid #e4dbf7;border-radius:8px;padding:7px;font-size:11px}
+.lv b{display:block;color:#5b21b6;margin-bottom:3px}
+.lv s{display:block;text-decoration:none;background:#f3edff;border-radius:4px;padding:3px 5px;margin-top:4px}
+.term{background:#140a2b;border-radius:14px;padding:16px;font:12.5px/1.75 "JetBrains Mono",monospace;color:#e3d6ff;box-shadow:0 20px 40px rgba(20,0,60,.35)}
+.term .k{color:var(--lime)}.term .m{color:#c4a6ff}
+.body{padding:26px 28px}
+@media(max-width:600px){.body,.vis{padding:22px}}
+.meta{display:flex;gap:8px;flex-wrap:wrap;font-size:13.5px}
+.meta span{background:var(--lila);border-radius:20px;padding:4px 12px}
+.meta .ok{background:var(--pur);color:#fff;font-weight:600}
+.body h3{font-size:clamp(24px,3vw,32px);font-weight:800;margin:12px 0 10px;letter-spacing:-.01em}
+.body>p{margin:0;color:var(--mute)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0 18px}
+.chips span{font-size:13.5px;border:1.5px solid var(--line);border-radius:20px;padding:3px 12px;font-weight:500}
+.links{display:flex;gap:10px;flex-wrap:wrap}
+.links .p{background:var(--pur);color:#fff}
+.links .s{border:1.5px solid var(--pur);color:light-dark(#5b21b6,#c4a6ff)}
+.mine{margin-top:22px;padding-top:18px;border-top:1px dashed var(--line)}
+.mine h4{font-size:19px;font-weight:700;margin-bottom:4px}
+.mine>p{color:var(--mute);margin:0 0 14px}
+.items{display:grid;gap:8px}
+.it{display:grid;grid-template-columns:6.5em minmax(0,1fr);gap:10px;background:var(--lila);border-radius:12px;padding:9px 12px;align-items:start}
+.it b{font-family:"JetBrains Mono",monospace;font-size:12.5px;color:light-dark(#5b21b6,#c4a6ff);padding-top:2px}
+.it strong{display:block}
+.it span{font-size:14px;color:var(--mute)}
+@media(max-width:480px){.it{grid-template-columns:minmax(0,1fr);gap:2px}}
+.tests{display:grid;gap:10px;margin-top:16px}
+.t{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;font-size:14.5px}
+.t em{font-style:normal;font-weight:600;color:light-dark(#5b21b6,#c4a6ff)}
+.t i{grid-column:1/-1;height:8px;border-radius:4px;background:var(--lila);overflow:hidden}
+.t i::after{content:"";display:block;height:100%;width:var(--v);background:var(--pur)}
+</style>
+<section class="projs" id="proyectos"><div class="w">
+  <div class="head">
+    <div><h2>Proyectos</h2><p>Dos repositorios del mismo módulo: el frontend del primer parcial, con datos simulados, y el backend del segundo, que le dio datos reales.</p></div>
+    <div class="tabs" role="group" aria-label="Filtrar proyectos">
+      <button id="f-todos" data-f="todos" aria-pressed="true">Todos</button>
+      <button id="f-front" data-f="front" aria-pressed="false">Frontend</button>
+      <button id="f-back" data-f="back" aria-pressed="false">Backend</button>
+    </div>
+  </div>
+
+  <article class="proj" data-k="front">
+    <div class="vis">
+      <div class="num">01</div>
+      <div class="win" aria-hidden="true">
+        <div class="bar"><i></i><i></i><i></i><span>spare · /gestion/mallas/M-COMP-2024</span></div>
+        <div class="lv">
+          <div><b>Nivel 1</b><s>Cálculo I</s><s>Programación I</s><s>Álgebra</s></div>
+          <div><b>Nivel 2</b><s>Cálculo II</s><s>Programación II</s><s>Física I</s></div>
+          <div><b>Nivel 3</b><s>Estructuras de datos</s><s>Bases de datos</s></div>
+        </div>
+      </div>
+      <div class="figs">
+        <div><b>10</b><span>componentes míos</span></div>
+        <div><b>52</b><span>commits míos</span></div>
+        <div><b>43</b><span>componentes del grupo</span></div>
+        <div><b>694</b><span>pruebas del grupo</span></div>
+      </div>
+    </div>
+    <div class="body">
+      <div class="meta"><span>Primer parcial</span><span>Trabajo en grupo</span><span class="ok">Completado</span></div>
+      <h3>SPARE · Frontend de Gestión</h3>
+      <p>Interfaz en Angular del módulo de Gestión: login, usuarios, roles y permisos, facultades, carreras, períodos, materias, mallas curriculares, docentes, carga masiva y panel administrativo. Los otros cuatro grupos de SPARE también usan sus componentes.</p>
+      <div class="chips"><span>Angular</span><span>TypeScript</span><span>Tailwind CSS 4</span><span>Signals</span><span>Reactive Forms</span><span>Vitest</span></div>
+      <div class="links"><a class="btn p" href="https://github.com/uees-ucom351-po2-2026/spare-frontend">Código fuente</a><a class="btn s" href="https://github.com/uees-ucom351-po2-2026/spare-frontend#readme">Documentación</a></div>
+      <div class="mine">
+        <h4>Mi aporte</h4>
+        <p>Me encargué de materias, mallas curriculares y docentes.</p>
+        <div class="items">
+          <div class="it"><b>C1-29 · 30</b><div><strong>Catálogo de materias</strong><span>Lista con búsqueda y filtro por estado, y formulario modal con validación del código SIAC.</span></div></div>
+          <div class="it"><b>C1-32 · 38</b><div><strong>Mallas curriculares</strong><span>Lista filtrable por carrera y estado, y un selector de malla reutilizable.</span></div></div>
+          <div class="it"><b>C1-34 · 35</b><div><strong>Detalle por niveles</strong><span>Materias agrupadas por semestre con totales de créditos y horas.</span></div></div>
+          <div class="it"><b>C1-36 · 37</b><div><strong>Editor de requisitos</strong><span>Agrega materias a la malla y bloquea ciclos y requisitos duplicados.</span></div></div>
+          <div class="it"><b>C1-40 · 41</b><div><strong>Docentes</strong><span>Directorio y formulario con carrera, usuario, código SIAC y materias habilitadas.</span></div></div>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <article class="proj" data-k="back">
+    <div class="vis">
+      <div class="num">02</div>
+      <div class="term" aria-hidden="true">
+        <div><span class="k">$</span> npm run migration:run</div>
+        <div><span class="m">✓</span> 5 migraciones aplicadas</div>
+        <div><span class="k">$</span> npm test</div>
+        <div><span class="m">✓</span> 126 de 126 pruebas unitarias</div>
+        <div><span class="k">$</span> npm run test:e2e</div>
+        <div><span class="m">✓</span> 86 de 86 · PostgreSQL 16</div>
+      </div>
+      <div class="figs">
+        <div><b>17</b><span>tablas en gestion</span></div>
+        <div><b>65</b><span>peticiones Bruno</span></div>
+        <div><b>32</b><span>permisos</span></div>
+        <div><b>8/8</b><span>criterios cumplidos</span></div>
+      </div>
+    </div>
+    <div class="body">
+      <div class="meta"><span>Segundo parcial</span><span>Trabajo en grupo</span><span class="ok">Completado</span></div>
+      <h3>SPARE · API de Gestión</h3>
+      <p>Servicio que guarda usuarios, permisos y el catálogo académico en PostgreSQL. Emite el token JWT que validan los cinco servicios de SPARE y publica seis vistas de solo lectura para que los demás grupos usen los datos sin copiarlos.</p>
+      <div class="chips"><span>NestJS 11</span><span>PostgreSQL 16</span><span>JWT</span><span>Swagger</span><span>Jest + supertest</span><span>Bruno</span></div>
+      <div class="links"><a class="btn p" href="https://github.com/uees-ucom351-po2-2026/spare-api-gestion">Código fuente</a><a class="btn s" href="https://github.com/uees-ucom351-po2-2026/spare-api-gestion#readme">Documentación</a></div>
+      <div class="mine">
+        <h4>Mi aporte</h4>
+        <p>Me tocó el frente de calidad e integración.</p>
+        <div class="items">
+          <div class="it"><b>G1-B14</b><div><strong>Pruebas</strong><span>Unitarias por cada regla y e2e por cada controlador, en memoria y con PostgreSQL.</span></div></div>
+          <div class="it"><b>G1-B15</b><div><strong>README y Bruno</strong><span>Guía para levantar el servicio desde cero y colección de peticiones por recurso.</span></div></div>
+          <div class="it"><b>G1-B16</b><div><strong>Login real</strong><span>JWT en el front, interceptores para el token y el 401, y guard con <code>/auth/me</code>.</span></div></div>
+          <div class="it"><b>G1-B17</b><div><strong>Servicios con HttpClient</strong><span>El catálogo pasa a la API real sin cambiar ningún componente.</span></div></div>
+        </div>
+        <div class="tests" aria-label="Resultados de las pruebas">
+          <div class="t"><span>Pruebas unitarias</span><em>126 de 126</em><i style="--v:100%"></i></div>
+          <div class="t"><span>Pruebas e2e en memoria</span><em>86 de 86</em><i style="--v:100%"></i></div>
+          <div class="t"><span>Pruebas e2e con PostgreSQL</span><em>86 de 86</em><i style="--v:100%"></i></div>
+        </div>
+      </div>
+    </div>
+  </article>
+</div></section>
+
+<style>
+footer{background:var(--deep);color:#cdb9ff;padding:40px 0;font-size:14.5px}
+footer .w{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;align-items:center}
+footer .logo{font-size:20px}
+</style>
+<footer><div class="w">
+  <a class="logo" href="#inicio">matías<span>.</span>dev</a>
+  <span>Grupo 1: José Luis Hidalgo, Julio Claros, Maximilian Rivas y Matías Sánchez</span>
+  <span>© 2026 · UEES</span>
+</div></footer>
+
+<script>
+{
+  const btns=[...document.querySelectorAll('.tabs button')];
+  const ps=[...document.querySelectorAll('.proj')];
+  btns.forEach(b=>b.addEventListener('click',()=>{
+    const f=b.dataset.f;
+    btns.forEach(x=>x.setAttribute('aria-pressed',x===b));
+    ps.forEach(p=>p.hidden=!(f==='todos'||p.dataset.k===f));
+  }));
+}
+</script>
+</body>
+</html>
